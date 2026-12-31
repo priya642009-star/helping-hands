@@ -70,3 +70,7 @@ dashboard only, and "Forgot password" shows the secure reset link (valid for
 - Quotation PDFs are generated on the server in `src/worker/pdf.ts`.
 - Deploy with Sites when publishing; `deploy.json` points to the built Worker
   and static assets.
+
+## License
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
